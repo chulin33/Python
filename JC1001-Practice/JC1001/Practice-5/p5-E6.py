@@ -1,7 +1,9 @@
-def multiply10(rhyme):
-  result=[i*10 for i in rhyme]
+def no_duplicate(rhyme):
+  result=[]
+  for i in rhyme:
+    if i not in result:
+      result.append(i)
   return result
 
-input_list=list(map(int,input().split()))
-final=multiply10(input_list)
-print(final)
+input_list=list(input())
+print(no_duplicate(input_list))
